@@ -181,9 +181,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `sizes[]` | object[] |  |
 | `sizes[].ean` | string |  |
 | `sizes[].size` | string |  |
-| `sizes[].price` | object |  |
+| `sizes[].price` | null |  |
 | `sizes[].in_stock` | boolean |  |
-| `sizes[].price_display` | object |  |
+| `sizes[].price_display` | null |  |
 | `title` | string |  |
 | `images` | string[] |  |
 | `category` | string |  |
