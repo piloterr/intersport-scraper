@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Intersport Product API](#intersport-product-api) | `/v2/intersport/product` | 2 | Read one Intersport product from its URL. You get price, brand, and the product details. |
-| [Intersport Search API](#intersport-search-api) | `/v2/intersport/search` | 2 | Search Intersport by keyword and page the sports grid. Cards include title, price, and product link. |
+| [Intersport Product API](#intersport-product-api) | `/v2/intersport/product` | 200 | Read one Intersport product from its URL. You get price, brand, and the product details. |
+| [Intersport Search API](#intersport-search-api) | `/v2/intersport/search` | 200 | Search Intersport by keyword and page the sports grid. Cards include title, price, and product link. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Intersport product from its URL. You get price, brand, and the product details.
 
-`GET | POST https://api.piloterr.com/v2/intersport/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/intersport/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -197,7 +197,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Intersport by keyword and page the sports grid. Cards include title, price, and product link.
 
-`GET | POST https://api.piloterr.com/v2/intersport/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/intersport/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -379,7 +379,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/intersport/product` **2**, `/v2/intersport/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/intersport/product` **200**, `/v2/intersport/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Intersport API return?
 
